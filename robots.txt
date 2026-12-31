@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yyim2.github.io/travel-archive/sitemap.xml
